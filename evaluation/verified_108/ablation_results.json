@@ -1,0 +1,26 @@
+{
+  "psnr": {
+    "paired_images": 108,
+    "mean_difference": -0.021845932231674234,
+    "median_difference": -0.13832125669810402,
+    "improved_images": 46,
+    "degraded_images": 62,
+    "unchanged_images": 0
+  },
+  "ssim": {
+    "paired_images": 108,
+    "mean_difference": -0.00048117062318557097,
+    "median_difference": -0.0006569844688399384,
+    "improved_images": 43,
+    "degraded_images": 65,
+    "unchanged_images": 0
+  },
+  "edge_f1": {
+    "paired_images": 108,
+    "mean_difference": 0.00017132993005034914,
+    "median_difference": -3.0952903652403663e-06,
+    "improved_images": 52,
+    "degraded_images": 54,
+    "unchanged_images": 2
+  }
+}
