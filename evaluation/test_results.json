@@ -1,0 +1,11 @@
+{
+    "num_images": 1,
+    "mean_ssim": 1.0,
+    "mean_snr_db": Infinity,
+    "mean_psnr_db": Infinity,
+    "mean_edge_f1": 0.9999999999836147,
+    "avg_latency_ms": 0.42194600217044353,
+    "min_latency_ms": 0.3027000930160284,
+    "max_latency_ms": 0.7426999509334564,
+    "fps": 2369.9715007515433
+}
