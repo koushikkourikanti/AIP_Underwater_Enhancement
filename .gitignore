@@ -142,3 +142,7 @@ desktop.ini
 # All generated model outputs and comparison images
 # are included unless excluded by another rule above.
 # ============================================================
+__pycache__/
+*.py[cod]
+.venv/
+.venv-eval/
