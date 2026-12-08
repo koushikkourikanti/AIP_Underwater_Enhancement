@@ -2295,7 +2295,7 @@ def cinematic_reveal_panel(image_sets):
 
 with st.sidebar:
 
-    st.title("ðŸŒŠ Ocean Vision X")
+    st.title("Ocean Vision X")
 
     st.caption(
         "GSU Â· ADVANCED IMAGE PROCESSING"
