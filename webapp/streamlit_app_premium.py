@@ -2559,6 +2559,11 @@ if page == "Mission Control":
 # ============================================================
 
 elif page == "Image Compare":
+    # OCEAN_VISION_FINAL_GALLERY_V1
+    from ocean_final_gallery import render_final_comparison_gallery
+    render_final_comparison_gallery(ROOT)
+    st.divider()
+
 
     hero(
         "WORKSPACE / VISUAL COMPARISON",
