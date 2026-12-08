@@ -77,7 +77,7 @@ DATASETS = {
             ROOT / "outputs/u_shape_400"
         ),
         "Guided Refinement": (
-            ROOT / "outputs/guided_refinement_400"
+            ROOT / "research_upgrade/final_outputs/water_net_guided_final_400"
         ),
     },
 
@@ -92,7 +92,7 @@ DATASETS = {
             ROOT / "outputs/benchmark_108/u_shape"
         ),
         "Guided Refinement": (
-            ROOT / "outputs/benchmark_108/guided_refinement"
+            ROOT / "research_upgrade/experiments/water_r2_e001_s025_108"
         ),
     },
 }
@@ -3302,7 +3302,7 @@ elif page == "Benchmark":
     hero(
         "WORKSPACE / REFERENCE-BASED METRICS",
         "SCIENTIFIC BENCHMARK",
-        "108 independently paired examples, "
+        "108 paired benchmark examples, "
         "per-image distributions, and direct "
         "Water-Net / U-Shape comparisons."
     )
@@ -3335,6 +3335,44 @@ elif page == "Benchmark":
                 "fewer than 108 valid pairs."
             )
 
+
+        # OCEAN_VISION_FINAL_TUNED_METRICS_V1
+        st.markdown("### Final Water-Net + Tuned Guided Results")
+
+        final_csv = (
+            ROOT / "research_upgrade" / "report_figures"
+            / "final_quantitative_results.csv"
+        )
+
+        if final_csv.is_file():
+            final_metrics = pd.read_csv(final_csv)
+
+            st.dataframe(
+                final_metrics.rename(
+                    columns={
+                        "Images": "Pairs",
+                        "PSNR": "PSNR (dB)",
+                        "Edge_F1": "Edge F1",
+                    }
+                ),
+                hide_index=True,
+                use_container_width=True,
+            )
+
+            st.caption(
+                "Exploratory evaluation on 108 paired images. "
+                "The same benchmark was used for parameter tuning. "
+                "The selected configuration is Water-Net + Guided "
+                "(radius=2, epsilon=0.001, strength=0.25, gamma=1.0)."
+            )
+        else:
+            st.warning("Final tuned evaluation CSV is unavailable.")
+
+        st.markdown("### Previous U-Shape Guided Ablation")
+        st.caption(
+            "The following ablation is from the earlier U-Shape "
+            "refinement experiment, not the final tuned Water-Net pipeline."
+        )
 
         # OCEAN_VISION_CECILIA_ABLATION_V1
 

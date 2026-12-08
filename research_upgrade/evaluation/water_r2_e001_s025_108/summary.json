@@ -1,0 +1,24 @@
+{
+  "matched_ids": 108,
+  "summary": {
+    "Water-Net": {
+      "num_images": 108,
+      "mean_psnr": 23.92048459197929,
+      "mean_ssim": 0.9069145484088096,
+      "mean_edge_f1": 0.8332108141847393
+    },
+    "U-Shape": {
+      "num_images": 108,
+      "mean_psnr": 24.03169955287834,
+      "mean_ssim": 0.8953040682010617,
+      "mean_edge_f1": 0.8301189331624349
+    },
+    "Guided": {
+      "num_images": 108,
+      "mean_psnr": 23.958710527646737,
+      "mean_ssim": 0.9081943755720238,
+      "mean_edge_f1": 0.8366800029058035
+    }
+  },
+  "skipped": []
+}
