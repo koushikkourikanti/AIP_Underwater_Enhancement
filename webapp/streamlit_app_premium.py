@@ -1,7 +1,7 @@
 ﻿
 """Ocean Vision X | Advanced Underwater Research Workbench.
 
-Georgia State University â€” CSC 8260
+Georgia State University — CSC 8260
 Single-file Streamlit application.
 
 Includes:
@@ -43,7 +43,7 @@ import streamlit as st
 
 st.set_page_config(
     page_title="Ocean Vision X | Research Console",
-    page_icon="ðŸŒŠ",
+    page_icon="🌊",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -66,7 +66,7 @@ EXTS = {
 }
 
 DATASETS = {
-    "LSUI Â· 400-image gallery": {
+    "LSUI · 400-image gallery": {
         "Original": (
             ROOT / "data/lsui/original_split/LSUI/test"
         ),
@@ -81,7 +81,7 @@ DATASETS = {
         ),
     },
 
-    "Paired benchmark Â· 108": {
+    "Paired benchmark · 108": {
         "Original": (
             ROOT / "external/U-shape_Transformer/test/input"
         ),
@@ -909,7 +909,7 @@ def hero(kicker, heading, description):
         + esc(description)
         + '</div>'
         '<div class="vx-chiprow">'
-        '<span class="vx-chip">GSU Â· CSC 8260</span>'
+        '<span class="vx-chip">GSU · CSC 8260</span>'
         '<span class="vx-chip">RESEARCH WORKBENCH</span>'
         '<span class="vx-chip">REAL SAVED OUTPUTS</span>'
         '</div>'
@@ -930,22 +930,22 @@ def stages():
 
     info = [
         (
-            "01 Â· INPUT",
+            "01 · INPUT",
             "Underwater images",
             "Absorption, color cast, and scattering",
         ),
         (
-            "02 Â· ENHANCE",
+            "02 · ENHANCE",
             "U-Shape Transformer",
             "Pretrained neural enhancement",
         ),
         (
-            "03 Â· REFINE",
+            "03 · REFINE",
             "Guided filtering",
             "Edge-aware guided filtering integrated with U-Shape outputs",
         ),
         (
-            "04 Â· EVALUATE",
+            "04 · EVALUATE",
             "Image-quality metrics",
             "108-image paired PSNR / SSIM / Edge F1",
         ),
@@ -1642,7 +1642,7 @@ def showcase(image_sets, animated):
                     '<span class="vx-beam"></span>'
                     '<div class="vx-frame-label">'
                     + esc(name)
-                    + ' Â· '
+                    + ' · '
                     + esc(image_id)
                     + '</div>'
                     '</div>'
@@ -1675,7 +1675,7 @@ def showcase(image_sets, animated):
             '<i class="vx-blip c"></i>'
             '</div>'
             '<div class="vx-small">'
-            'Decorative sonar animationâ€”not '
+            'Decorative sonar animation—not '
             'sensor data or model inference.'
             '</div>'
             '</div>',
@@ -2251,7 +2251,7 @@ def cinematic_reveal_panel(image_sets):
         + '<div class="vx-portal-right">'
 
         + '<div class="vx-portal-kicker">'
-        'VISUAL STORY Â· IMAGE '
+        'VISUAL STORY · IMAGE '
         + html.escape(image_id)
         + '</div>'
 
@@ -2263,13 +2263,13 @@ def cinematic_reveal_panel(image_sets):
         'An automatic wipe between a saved original '
         'image and its guided-refinement result. '
         'Moving light rays, bubbles, and scan accents '
-        'are decorativeâ€”not sensor measurements.'
+        'are decorative—not sensor measurements.'
         '</div>'
 
         + '<div class="vx-steps">'
         '<span>INPUT</span>'
         '<span>GUIDED</span>'
-        '<span>GUIDED Â· READY</span>'
+        '<span>GUIDED · READY</span>'
         '<span>BENCHMARK</span>'
         '</div>'
 
@@ -2298,7 +2298,7 @@ with st.sidebar:
     st.title("Ocean Vision X")
 
     st.caption(
-        "GSU Â· ADVANCED IMAGE PROCESSING"
+        "GSU · ADVANCED IMAGE PROCESSING"
     )
 
     st.divider()
@@ -2345,15 +2345,15 @@ with st.sidebar:
     st.divider()
 
     st.caption(
-        "Koushik Â· Models & app"
+        "Koushik · Models & app"
     )
 
     st.caption(
-        "Harika Â· Guided refinement"
+        "Harika · Guided refinement"
     )
 
     st.caption(
-        "Cecilia Â· Evaluation"
+        "Cecilia · Evaluation"
     )
 
     st.link_button(
@@ -2401,7 +2401,7 @@ summaries = load_summaries()
 
 
 # ============================================================
-# PAGE 1 â€” MISSION CONTROL
+# PAGE 1 — MISSION CONTROL
 # ============================================================
 
 if page == "Mission Control":
@@ -2555,7 +2555,7 @@ if page == "Mission Control":
 
 
 # ============================================================
-# PAGE 2 â€” IMAGE COMPARE
+# PAGE 2 — IMAGE COMPARE
 # ============================================================
 
 elif page == "Image Compare":
@@ -2718,7 +2718,7 @@ elif page == "Image Compare":
 
 
 # ============================================================
-# PAGE 3 â€” LIVE LAB
+# PAGE 3 — LIVE LAB
 # ============================================================
 
 elif page == "Live Lab":
@@ -2727,7 +2727,7 @@ elif page == "Live Lab":
         "WORKSPACE / EXPERIMENTAL POST-PROCESSING",
         "LIVE REFINEMENT LAB",
         "Change guided-filter parameters and "
-        "observe spatial changes instantlyâ€”"
+        "observe spatial changes instantly—"
         "without neural model inference."
     )
 
@@ -2905,9 +2905,9 @@ elif page == "Live Lab":
             )
 
             st.caption(
-                f"Applied: radius {radius} Â· "
-                f"Îµ {epsilon:.3f} Â· "
-                f"Î± {alpha:.2f} Â· "
+                f"Applied: radius {radius} · "
+                f"Îµ {epsilon:.3f} · "
+                f"Î± {alpha:.2f} · "
                 f"edge percentile {percentile}"
             )
 
@@ -2960,7 +2960,7 @@ elif page == "Live Lab":
 
 
 # ============================================================
-# PAGE 4 â€” VISUAL FORENSICS
+# PAGE 4 — VISUAL FORENSICS
 # ============================================================
 
 elif page == "Visual Forensics":
@@ -3154,11 +3154,11 @@ elif page == "Visual Forensics":
                     ),
                     (
                         ea,
-                        "Canny Â· " + a_name
+                        "Canny · " + a_name
                     ),
                     (
                         eb,
-                        "Canny Â· " + b_name
+                        "Canny · " + b_name
                     ),
                 ]
 
@@ -3212,7 +3212,7 @@ elif page == "Visual Forensics":
                     )
 
                 fig.update_xaxes(
-                    title="Intensity (0â€“255)"
+                    title="Intensity (0–255)"
                 )
 
                 fig.update_yaxes(
@@ -3292,14 +3292,14 @@ elif page == "Visual Forensics":
                 )
 
             st.caption(
-                "Display-only alignment at 256 Ã— 256. "
+                "Display-only alignment at 256 × 256. "
                 "Scientific scores come only from saved "
                 "paired-reference CSV files."
             )
 
 
 # ============================================================
-# PAGE 5 â€” SCIENTIFIC BENCHMARK
+# PAGE 5 — SCIENTIFIC BENCHMARK
 # ============================================================
 
 elif page == "Benchmark":
@@ -3314,7 +3314,7 @@ elif page == "Benchmark":
 
     st.info(
         "These results are from 108 paired "
-        "repository examples at 256 Ã— 256, "
+        "repository examples at 256 × 256, "
         "not the 400-image LSUI gallery."
     )
 
@@ -3788,7 +3788,7 @@ elif page == "Benchmark":
 
 
 # ============================================================
-# PAGE 6 â€” RESEARCH NOTEBOOK
+# PAGE 6 — RESEARCH NOTEBOOK
 # ============================================================
 
 else:
@@ -3847,7 +3847,7 @@ else:
     st.write(
         "The separate 108-image repository example "
         "benchmark has aligned reference pairs "
-        "at 256 Ã— 256."
+        "at 256 × 256."
     )
 
     st.write(
@@ -3869,11 +3869,11 @@ else:
     st.markdown(
         "[Water-Net paper]"
         "(https://arxiv.org/abs/1901.05495)"
-        " Â· "
+        " · "
         "[U-Shape Transformer repository]"
         "(https://github.com/LintaoPeng/"
         "U-shape_Transformer_for_Underwater_Image_Enhancement)"
-        " Â· "
+        " · "
         "[Guided Image Filtering]"
         "(https://people.csail.mit.edu/kaiming/"
         "publications/eccv10guidedfilter.pdf)"
@@ -3887,13 +3887,13 @@ else:
 st.divider()
 
 st.caption(
-    "Ocean Vision X Â· Georgia State University Â· "
-    "CSC 8260 Â· AIP Research Demonstration"
+    "Ocean Vision X · Georgia State University · "
+    "CSC 8260 · AIP Research Demonstration"
 )
 
 # vx_four_stage_v3
 # ============================================================
-# OCEAN VISION X PRO â€” PREMIUM VISUAL THEME
+# OCEAN VISION X PRO — PREMIUM VISUAL THEME
 # ============================================================
 
 from premium_theme import apply_premium_styles
