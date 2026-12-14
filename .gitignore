@@ -142,3 +142,16 @@ desktop.ini
 # All generated model outputs and comparison images
 # are included unless excluded by another rule above.
 # ============================================================
+
+# Python environments and caches
+.venv*/
+__pycache__/
+*.pyc
+
+# Temporary backups
+*.bak
+*.before_width_fix.bak
+
+# Local integration scripts
+integrate_cecilia.py
+integrate_ablation.py
